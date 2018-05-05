@@ -6,6 +6,8 @@ Una cola de atención es la unidad que ordena cómo asignar usuarios a agentes. 
 
 Para configurar el sistema de coles se deberá acceder al panel de *Configuración* en la sección *Operación humana*. Allí se encuentran disponible la lista de colas con todos los parámetros que pueden ser modificados.
 
+![config](https://raw.githubusercontent.com/botmakers/docs/master/images/human.PNG)
+
 # Asignación de colas a los agentes
 
 La configuración de cada uno de los agentes se puede realizar en la pantalla de roles, seleccionando las colas que cada agente puede atender
